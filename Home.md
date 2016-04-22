@@ -10,10 +10,12 @@ These big nodes are replacement or new nodes for node-red. They all have multipl
 
 # Working with blocks of data
 
-node is made to work with messages, a payload. Each message must be an entire feed of data, a file for example. With high volumes, this behaviour sometimes turns into out of memory messages or service hangs.
+node is made to work with messages, payloads. Each message must be an entire feed of data, a file for example. With high volumes, this behaviour sometimes turns into out of memory messages or service hangs.
 
 Working with blocks implies that the node _knows_ when the feed **starts** and when it **ends**. The control messages have two purposes, to give statistics and to give other nodes the informations about start and stop.
 
 Example of bindings for a big file reader and a big csv parser
 ![](https://cloud.githubusercontent.com/assets/18165555/14755596/c21f3bbe-08e3-11e6-9dd5-73b499dd2469.png)
+
+The second connector is bound to the big csv entry so that it knows where is the first line and so the header
 
