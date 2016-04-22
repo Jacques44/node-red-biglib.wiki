@@ -32,6 +32,8 @@ If a payload message is sent to the node, it acts as a filter in "standalone" mo
 
 # Data Generator
 
-Big nodes may acts as data generators usually from files. If a big csv node is setup with a filename, any incoming payload message is a trigger to start reading the filename and not a data block to parse any more.
+Big nodes may acts as data generators usually from files. If a big csv node is setup with a filename, any incoming payload message is a trigger to start reading the filename. The incoming payload message is so not a data block to parse any more.
 
+If filenames are sent by a _watch node_ for example, the best way to parse them is to use a [big file](https://github.com/Jacques44/node-red-contrib-bigfile) node:
+![](https://cloud.githubusercontent.com/assets/18165555/14756528/42a21d00-08ea-11e6-8646-7c6651d7729d.png)
 
