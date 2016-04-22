@@ -1,6 +1,6 @@
 # Introduction
 
-node-red-biglib is a library module for my project of big nodes.
+node-red-biglib is a library module for my big nodes projects.
 These big nodes are replacement or new nodes for node-red. They all have multiple features sur as
 
 * **designed to work with blocks of data** that means big volume. This feature implies control messages as a csv parser needs to know where is the first line while receiving multiple blocks
