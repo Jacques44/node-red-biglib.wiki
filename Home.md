@@ -44,3 +44,4 @@ If filenames are sent by a _watch node_ for example, the best way to parse them 
 Big nodes may receive **config messages** in order to change their internal behaviour. For example, a big line node has a _keepEmptyLines_ option available through the setup window. If a node receives a message with `{ "config": { "keepEmptyLines": true } }`, il will reconfigure itself on the fly. 
 
 If such a message contains a filename to parse, the big node turns itself into a data generator as described before
+
