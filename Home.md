@@ -10,6 +10,7 @@ These big nodes are replacement or new nodes for node-red. They all have multipl
 
 # Working with blocks of data
 
+## Control messages
 node is made to work with messages, payloads. Each message must be an entire feed of data, a file for example. With high volumes, this behaviour sometimes turns into out of memory messages or service hangs.
 
 Working with blocks implies that the node _knows_ when the feed **starts** and when it **ends**. The control messages have two purposes, to give statistics and to give other nodes the informations about start and stop.
@@ -18,4 +19,12 @@ Example of bindings for a big file reader and a big csv parser
 ![](https://cloud.githubusercontent.com/assets/18165555/14755596/c21f3bbe-08e3-11e6-9dd5-73b499dd2469.png)
 
 The second connector is bound to the big csv entry so that it knows where is the first line and so the header
+
+## Internal algorithm and block mode
+If the node receives a message with `{ "control": { "state": "start" } }`, the node turns into **block mode**. In this mode, each payload even with the control message is a block of data it will parse.
+
+When the node receives a message with `{ "control": { "state": "end" } }`, the node parses the payload if defined and ends the work sending also a control message with an end status.
+
+
+
 
