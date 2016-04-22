@@ -30,4 +30,8 @@ The node may be used as a **classic filter** to filter or parse a simple coheren
 
 If a payload message is sent to the node, it acts as a filter in "standalone" mode as if has received a all in one bundle with a _start + data + end_ flow.
 
+# Data Generator
+
+Big nodes may acts as data generators usually from files. If a big csv node is setup with a filename, any incoming payload message is a trigger to start reading the filename and not a data block to parse any more.
+
 
