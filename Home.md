@@ -16,6 +16,7 @@ node is made to work with messages, payloads. Each message must be an entire fee
 Working with blocks implies that the node _knows_ when the feed **starts** and when it **ends**. The control messages have two purposes, to give statistics and to give other nodes the informations about start and stop.
 
 Example of bindings for a [big file](https://github.com/Jacques44/node-red-contrib-bigfile) reader and a [big csv](https://github.com/Jacques44/node-red-contrib-bigcsv) parser
+
 ![](https://cloud.githubusercontent.com/assets/18165555/14755596/c21f3bbe-08e3-11e6-9dd5-73b499dd2469.png)
 
 The second connector is bound to the big csv entry so that it knows where is the first line and so the header
@@ -35,5 +36,6 @@ If a payload message is sent to the node, it acts as a filter in "standalone" mo
 Big nodes may acts as data generators usually from files. If a big csv node is setup with a filename, any incoming payload message is a trigger to start reading the filename. The incoming payload message is so not a data block to parse any more.
 
 If filenames are sent by a _watch node_ for example, the best way to parse them is to use a [big file](https://github.com/Jacques44/node-red-contrib-bigfile) node:
+
 ![](https://cloud.githubusercontent.com/assets/18165555/14756528/42a21d00-08ea-11e6-8646-7c6651d7729d.png)
 
