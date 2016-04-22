@@ -15,7 +15,7 @@ node is made to work with messages, payloads. Each message must be an entire fee
 
 Working with blocks implies that the node _knows_ when the feed **starts** and when it **ends**. The control messages have two purposes, to give statistics and to give other nodes the informations about start and stop.
 
-Example of bindings for a big file reader and a big csv parser
+Example of bindings for a [big file](https://github.com/Jacques44/node-red-contrib-bigfile) reader and a [big csv](https://github.com/Jacques44/node-red-contrib-bigcsv) parser
 ![](https://cloud.githubusercontent.com/assets/18165555/14755596/c21f3bbe-08e3-11e6-9dd5-73b499dd2469.png)
 
 The second connector is bound to the big csv entry so that it knows where is the first line and so the header
@@ -26,8 +26,8 @@ If the node receives a message with `{ "control": { "state": "start" } }`, the n
 When the node receives a message with `{ "control": { "state": "end" } }`, the node parses the payload if defined and ends the work sending also a control message with an end status.
 
 ## Classical behaviour
-The node may be used as a classic filter to filter or parse a simple coherent block of data within a single payload message.
+The node may be used as a **classic filter** to filter or parse a simple coherent block of data within a single payload message.
 
-If a payload message is sent to the node, it acts as a filter in "standalone" mode as if has received a all in one bundle with a start + data + end flow.
+If a payload message is sent to the node, it acts as a filter in "standalone" mode as if has received a all in one bundle with a _start + data + end_ flow.
 
 
